@@ -1,0 +1,3 @@
+Welcome to the heaven wiki!
+
+Here we discuss some details and background knowledge of the specific analyses that can be performed with the heaven functions.
